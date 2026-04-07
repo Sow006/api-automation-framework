@@ -1,0 +1,28 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Automation Regression Suite" verbose="2" parallel="classes" thread-count="3">
+
+    <test name="GET Users Tests">
+        <classes>
+            <class name="com.saisowmya.api.tests.GetUsersTest"/>
+        </classes>
+    </test>
+
+    <test name="Create User Tests">
+        <classes>
+            <class name="com.saisowmya.api.tests.CreateUserTest"/>
+        </classes>
+    </test>
+
+    <test name="Update and Delete User Tests">
+        <classes>
+            <class name="com.saisowmya.api.tests.UpdateDeleteUserTest"/>
+        </classes>
+    </test>
+
+    <test name="Authentication Tests">
+        <classes>
+            <class name="com.saisowmya.api.tests.AuthTest"/>
+        </classes>
+    </test>
+
+</suite>
